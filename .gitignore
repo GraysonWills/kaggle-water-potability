@@ -1,0 +1,59 @@
+# Data files (track with Git LFS or keep local only)
+data/
+*.csv
+*.tsv
+*.parquet
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.feather
+*.npy
+*.npz
+
+# Large files
+*.zip
+*.tar.gz
+*.7z
+*.rar
+
+# Images / model weights
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.pth
+*.pt
+*.onnx
+*.pb
+*.h5
+*.hdf5
+*.safetensors
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
